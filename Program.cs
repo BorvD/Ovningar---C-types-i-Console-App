@@ -42,7 +42,10 @@
             //Console.WriteLine("ecwwc");
             //Console.ResetColor();
 
-
+            //Övning 6
+            Console.WriteLine("Press any key to close program");
+            Console.ReadKey();
+            Console.WriteLine("Program closing down");
         }
     }
 }
